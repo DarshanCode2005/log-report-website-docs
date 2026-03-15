@@ -1,0 +1,311 @@
+Issues found in 65 inputs. Find details below.
+
+[markdown/docs/community/000-onboarding/ambassador-guide.md]:
+[404] https://www.asyncapi.com/020-governance-and-policies/AMBASSADOR_PROGRAM | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/000-onboarding/docs-onboarding-checklist.md]:
+[404] https://www.asyncapi.com/010-contribution-guidelines/git-workflow | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/010-contribution-guidelines/prerequisite-knowledge | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/010-contribution-guidelines/technical-writer-contributor-responsibilities | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/011-styleguide | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+
+[markdown/docs/community/000-onboarding/index.md]:
+[404] https://www.asyncapi.com/010-contribution-guidelines | Error (cached)
+
+[markdown/docs/community/000-onboarding/maintainer-guide.md]:
+[404] https://github.com/issues?page=1&q=is%3Aopen+org%3Aasyncapi+sort%3Aupdated-desc+label%3A%22good+first+issue%22 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/pulls?q=is%3Aopen+org%3Aasyncapi+sort%3Aupdated-desc+archived%3Afalse+ | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/010-contribution-guidelines/git-workflow | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/000-onboarding/upholding-code-of-conduct.md]:
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+[404] https://www.asyncapi.com/COC-incident-resolution-procedures | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/CODE_OF_CONDUCT_COMMITTEE | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/010-contribution-guidelines/Become-maintainer-in-existing-project.md]:
+[404] https://github.com/issues?page=1&q=is%3Aopen+org%3Aasyncapi+sort%3Aupdated-desc+label%3A%22good+first+issue%22 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/010-contribution-guidelines/conventional-commits | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/git-workflow | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/010-contribution-guidelines/BOUNTY_PROGRAM.md]:
+[404] https://www.asyncapi.com/MAINTAINERS.yaml | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/010-contribution-guidelines/code-contributor-guide.md]:
+[404] https://www.asyncapi.com/010-contribution-guidelines/conventional-commits | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/git-workflow | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/010-contribution-guidelines/contribution-flow.md]:
+[404] https://github.com/issues?page=1&q=is%3Aopen+org%3Aasyncapi+sort%3Aupdated-desc+label%3A%22good+first+issue%22 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/issues?q=is%3Aopen+org%3Aasyncapi+label%3A%22good+first+issue%22 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/000-onboarding | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/000-onboarding/docs-onboarding-checklist | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/011-styleguide | Error (cached)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+[404] https://www.asyncapi.com/conventional-commits | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/git-workflow | Error (cached)
+
+[markdown/docs/community/010-contribution-guidelines/git-workflow.md]:
+[404] https://www.asyncapi.com/010-contribution-guidelines/conventional-commits | Error (cached)
+
+[markdown/docs/community/010-contribution-guidelines/identifying-good-first-issues.md]:
+[404] https://www.asyncapi.com/git-workflow | Error (cached)
+
+[markdown/docs/community/010-contribution-guidelines/mentoring-maintainers.md]:
+[404] https://www.asyncapi.com/docs/community/onboarding-guide/maintainer-guide | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/010-contribution-guidelines/open-docs-pull-request.md]:
+[404] https://www.asyncapi.com/010-contribution-guidelines/conventional-commits | Error (cached)
+
+[markdown/docs/community/010-contribution-guidelines/recognizing-contributors-and-appointing-new-maintainers.md]:
+[404] https://www.asyncapi.com/docs/community/onboarding-guide/maintainer-guide | Error (cached)
+
+[markdown/docs/community/010-contribution-guidelines/tools-and-setup.md]:
+[404] https://www.asyncapi.com/git-workflow | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/011-styleguide/styling.md]:
+[404] https://www.asyncapi.com/010-contribution-guidelines | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/011-styleguide/version-control.md]:
+[404] https://www.asyncapi.com/010-contribution-guidelines/contribution-flow | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/020-governance-and-policies/GOVERNANCE.md]:
+[ERROR] https://social.fmvilas.me/@fran | Network error: SSL certificate expired. Site needs to renew certificate (error sending request for url (https://social.fmvilas.me/@fran)): SSL certificate expired. Site needs to renew certificate
+[404] https://www.asyncapi.com/CHARTER | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/voting | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/020-governance-and-policies/PROJECT_FUNDING.md]:
+[404] https://github.com/asyncapi/glee/issues/256 | Error (cached)
+
+[markdown/docs/community/020-governance-and-policies/TSC_MEMBERSHIP.md]:
+[404] https://www.asyncapi.com/010-contribution-guidelines/Become-maintainer-in-existing-project | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+[404] https://www.asyncapi.com/CHARTER | Error (cached)
+[404] https://www.asyncapi.com/CHARTER#2-technical-steering-committee | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/WORKING_GROUPS | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/020-governance-and-policies/voting.md]:
+[404] https://www.asyncapi.com/CHARTER#5-tsc-voting | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/TSC_VOTING_OVERVIEW | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/020-governance-and-policies/WORKING_GROUPS.md]:
+[404] https://www.asyncapi.com/060-meetings-and-communication/MEETINGS_ORGANIZATION | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+
+[markdown/docs/community/050-mentorship-program/asyncapi-mentorship-2022-project-ideas.md]:
+[404] https://github.com/asyncapi/design-system/issues/4 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/glee/issues/25 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/glee/issues/27 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/glee/issues/255 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/glee/issues/256 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/glee/issues/257 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/glee/issues/258 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/glee/issues/260 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+[404] https://www.asyncapi.com/insights | Error (cached)
+
+[markdown/docs/community/050-mentorship-program/asyncapi-mentorship-2023-project-ideas.md]:
+[404] https://github.com/asyncapi/glee/issues/431 | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+[404] https://www.asyncapi.com/insights | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/050-mentorship-program/asyncapi-mentorship-2024-project-ideas.md]:
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+[404] https://www.asyncapi.com/insights | Error (cached)
+
+[markdown/docs/community/050-mentorship-program/asyncapi-mentorship-README.md]:
+[404] https://github.com/devilkiller-ag | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/asyncapi-mentorship-2022-project-ideas.md | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/asyncapi-mentorship-2023-project-ideas.md | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/asyncapi-mentorship-2024-project-ideas.md | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/asyncapi-mentorship-2025-README | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/insights | Error (cached)
+
+[markdown/docs/community/050-mentorship-program/index.md]:
+[404] https://www.asyncapi.com/asyncapi-mentorship-README | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/hacktoberfest/README | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/insights | Error (cached)
+[404] https://www.asyncapi.com/openforce/README | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/seasonofdocs-2023-README | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/summerofcode-README | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/winterofcode-2023-README | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/050-mentorship-program/insights.md]:
+[404] https://github.com/devilkiller-ag | Error (cached)
+
+[markdown/docs/community/050-mentorship-program/summer-of-code-2026-project-ideas.md]:
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/050-mentorship-program/summerofcode-2021-README.md]:
+[404] https://github.com/asyncapi/asyncapi/blob/master/versions/2.0.0/asyncapi.md | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/050-mentorship-program/summerofcode-2023-asyncapi-gsoc-ideas-page.md]:
+[404] https://github.com/asyncapi/.github/blob/master/CHARTER.md | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+
+[markdown/docs/community/050-mentorship-program/summerofcode-2024-asyncapi-gsoc-ideas-page.md]:
+[404] https://github.com/devilkiller-ag | Error (cached)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Error (cached)
+
+[markdown/docs/community/050-mentorship-program/summerofcode-2025-asyncapi-gsoc-ideas-page.md]:
+[404] https://github.com/devilkiller-ag | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/060-meetings-and-communication/slack-etiquette | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/050-mentorship-program/summerofcode-README.md]:
+[404] https://www.asyncapi.com/summerofcode-2024-asyncapi-gsoc-ideas-page | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/060-meetings-and-communication/docs-community.md]:
+[404] https://github.com/asyncapi/generator/tree/master/docs | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/parser-js/tree/master/docs | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/MEETINGS_ORGANIZATION | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/070-marketing/webinar_series_initiative.md]:
+[404] https://www.asyncapi.com/webinar_planning_template | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/CODE_OF_CONDUCT_COMMITTEE.md]:
+[404] https://github.com/alequetzalli | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/COC-incident-resolution-procedures | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/COC-incident-resolution-procedures#conflicts-of-interest | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/maintainership-guide/amp-code-of-conduct.md]:
+[404] https://github.com/asyncapi/community/blob/master/code_of_conduct/coc-incident-resolution-procedures.md | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/maintainership-guide/amp-contributor-how-to-apply.md]:
+[404] https://www.asyncapi.com/timeline-and-schedule | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/maintainership-guide/amp-evaluation-process.md]:
+[404] https://www.asyncapi.com/stipend-and-payments/disbursement | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/maintainership-guide/amp-mentor-support-and-escalation-path.md]:
+[404] https://github.com/asyncapi/community/blob/master/code_of_conduct/coc-incident-resolution-procedures.md | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/community/maintainership-guide/amp-payments-disbursement.md]:
+[404] https://www.asyncapi.com/assets/open-collective-action.png | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/assets/open-collective-invoice.png | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/concepts/asyncapi-document/server-security.md]:
+[404] https://www.asyncapi.com/securing-operations | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/concepts/server.md]:
+[404] https://www.asyncapi.com/channel | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/consumer | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/producer | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/protocol | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/guides/validate.md]:
+[502] https://github.com/asyncapi/spec-json-schemas#custom-validation-needs | Rejected status code: 502 Bad Gateway (configurable with "accept" option)
+
+[markdown/docs/reference/specification/v3.0.0.md]:
+[404] https://github.com/asyncapi/bindings/blob/master/sns/README.md#channel | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/bindings/blob/master/sns/README.md#message | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/bindings/blob/master/sns/README.md#operation | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/reference/specification/v3.1.0.md]:
+[404] https://github.com/asyncapi/bindings/blob/master/sns/README.md#channel | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/bindings/blob/master/sns/README.md#message | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/bindings/blob/master/sns/README.md#operation | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/cli/context.md]:
+[404] https://www.asyncapi.com/usage#asyncapi-config-context | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/cli/contributing-prs.md]:
+[404] https://www.asyncapi.com/DEVELOPMENT.md | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/cli/installation.md]:
+[404] https://github.com/asyncapi/cli/releases/latest/download/asyncapi.x86.exe | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/cli/usage.md]:
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/bundle.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/analytics.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/auth/add.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/context/add.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/context/current.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/context/edit.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/context/index.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/context/init.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/context/list.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/context/remove.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/context/use.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/index.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/config/versions.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/convert.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/diff.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/format.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/generate/client.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/generate/fromTemplate.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/generate/index.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/generate/models.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/new/file.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/new/index.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/new/template.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/optimize.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/pretty.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/start/api.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/start/index.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/start/preview.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/start/studio.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/asyncapi/cli/blob/v5.0.7/src/commands/validate.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://github.com/oclif/plugin-autocomplete/blob/v3.2.40/src/commands/autocomplete/index.ts | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/asyncapi-document.md]:
+[404] https://www.asyncapi.com/hooks | Error (cached)
+[404] https://www.asyncapi.com/parser | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/react-render-engine | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/template-context | Error (cached)
+
+[markdown/docs/tools/generator/configuration-file.md]:
+[404] https://nodejs.dev/learn/semantic-versioning-using-npm | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/hooks#official-library | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/generator-template.md]:
+[404] https://www.asyncapi.com/template-development | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/hooks.md]:
+[404] https://www.asyncapi.com/api | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/configuration-file | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/file-templates | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/index.md]:
+[404] https://www.asyncapi.com/generator/asyncapi-document | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/generator/asyncapi-document#method-1-originalasyncapi-and-template | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/generator/asyncapi-document#method-2-asyncapi-and-template | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/generator/parser | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/generator/react-render-engine | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/generator/template | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/generator/template-context | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/installation-guide.md]:
+[404] https://www.asyncapi.com/asyncapi-document | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/template | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/model-generation.md]:
+[404] https://www.asyncapi.com/asyncapi-document | Error (cached)
+
+[markdown/docs/tools/generator/parser.md]:
+[404] https://www.asyncapi.com/asyncapi-document | Error (cached)
+[404] https://www.asyncapi.com/react-render-engine | Rejected status code: 404 Not Found (configurable with "accept" option)
+[404] https://www.asyncapi.com/template-context | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/template-context.md]:
+[404] https://www.asyncapi.com/asyncapi-document | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/template-development.md]:
+[404] https://www.asyncapi.com/configuration-file | Error (cached)
+[404] https://www.asyncapi.com/hooks | Error (cached)
+[404] https://www.asyncapi.com/react-render-engine | Error (cached)
+
+[markdown/docs/tools/generator/template.md]:
+[404] https://www.asyncapi.com/asyncapi-document | Error (cached)
+[404] https://www.asyncapi.com/baked-in-templates | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/typescript-support.md]:
+[404] https://www.asyncapi.com/hooks | Rejected status code: 404 Not Found (configurable with "accept" option)
+
+[markdown/docs/tools/generator/usage.md]:
+[404] https://www.asyncapi.com/api | Error (cached)
+
+[markdown/docs/tools/generator/versioning.md]:
+[404] https://www.asyncapi.com/asyncapi-document | Error (cached)
+
+🔍 1697 Total (in 1m 29s) ✅ 1377 OK 🚫 177 Errors 👻 30 Excluded 🔀 113 Redirects
+
